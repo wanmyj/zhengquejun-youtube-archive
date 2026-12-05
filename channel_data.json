@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01 10:56:28 UTC",
+  "updated_utc": "2026-12-05 14:48:06 UTC",
   "channel": {
     "id": "UCibSUXxQ8HFzfGcmmI6hcGw",
     "title": "正确君",
@@ -8,6 +8,16 @@
   },
   "playlists": [],
   "videos": [
+    {
+      "idx": 21,
+      "vid": "rIJeUOfQt8Y",
+      "title": "强推数字人民币，国家到底图什么？",
+      "duration": "37:47",
+      "published_iso": "2026-12-05T09:00:30Z",
+      "published_utc": "2026-12-05 09:00:30 UTC",
+      "url": "https://www.youtube.com/watch?v=rIJeUOfQt8Y",
+      "playlists": []
+    },
     {
       "idx": 20,
       "vid": "W7Q796aPHnQ",
@@ -21,7 +31,7 @@
     {
       "idx": 19,
       "vid": "3fnROnJZPxE",
-      "title": "邓小平为什么开放，习近平为什么收紧？看懂中国开倒车背后的权力账本",
+      "title": "邓小平为什么开放，习近平为什么收紧？看懂中国“一放一收”背后的权力账本",
       "duration": "50:56",
       "published_iso": "2026-11-28T11:00:26Z",
       "published_utc": "2026-11-28 11:00:26 UTC",
